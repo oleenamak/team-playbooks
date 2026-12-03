@@ -6,5 +6,6 @@
 | Research | Assigned research worker | [campaign-research](campaign-research/SKILL.md) |
 | Brief | Marketing Lead; Chief of Staff may cover | [campaign-brief](campaign-brief/SKILL.md) |
 | Landing page copy | Marketing Lead; Chief of Staff may cover | [landing-page](landing-page/SKILL.md) |
+| Lifecycle sequence (rulebook, dry run, message specs) | Marketing Lead; Chief of Staff may cover | [lifecycle-sequence](lifecycle-sequence/SKILL.md) |
 
 These are repository skill definitions, not automatically installed runtime agents. Explicitly load the relevant SKILL.md in GrokBot/T3 unless its harness is configured to discover it. Keep this repository canonical; do not maintain independently edited installed copies. Read setup in ../setup/campaign-brief.md.
