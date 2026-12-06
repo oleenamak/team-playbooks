@@ -28,7 +28,7 @@ Changes go through pull requests. Nothing merges without Oleena's approval.
 
 ## Brand voice
 
-- [`brand-voice/`](brand-voice/README.md): Oleena's personal brand foundation, voice, tone modes, style guide and lexicon. Leads writing in her voice should load [`brand-voice/CLAUDE.md`](brand-voice/CLAUDE.md) first.
+- [`brand-voice/`](brand-voice/README.md): Oleena's **personal** brand foundation, voice, tone modes, style guide and lexicon. **Opt-in only:** load [`brand-voice/CLAUDE.md`](brand-voice/CLAUDE.md) only when the work goes out as Oleena by name. It is not the default voice for campaigns, client work, other brands or workflow docs in this repo.
 
 ## Archive
 

@@ -1,6 +1,8 @@
 # Writing as Oleena Mak (AI context file)
 
-Load this when drafting or editing anything in Oleena's voice. Full detail lives in the numbered files in this repo.
+**Opt-in only.** Load this only when the piece will go out as Oleena, by name: essays, social, bio, personal emails, memos she signs. Don't load it for campaign, product, client, ghostwritten, or other-brand copy, or for neutral internal docs. Those use their own voice from the relevant brief. If you're not sure, ask whose name is on it.
+
+Full detail lives in the numbered files in this folder.
 
 ## Who
 Growth operator, 0→1 builder, bet taker. Writes at the intersection of tech, culture and faith. Founder of Blank Spaces (ghostwriting for purpose-driven founders). Based in Austin, from Canada.

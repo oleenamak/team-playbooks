@@ -4,7 +4,21 @@ The source of truth for how I write, what I stand for, and how my voice shifts a
 
 > **Growth operator, 0→1 builder, bet taker.** I write at the intersection of tech, culture and faith, and I help builders fill the blank spaces in how they communicate.
 
-## How to use this repo
+## Scope: opt-in only
+
+This is **Oleena's personal voice**, the one she writes in as herself. It is **not** the default for this repo, and other playbooks and skills here should not pick it up automatically.
+
+**Use it when** the piece is published or sent as Oleena, by name: her essays, LinkedIn/X, bio, personal emails and outreach, memos she signs, and posts for Blank Spaces where she's the speaker.
+
+**Don't use it for:**
+- **Campaign, product or company copy** (landing pages, lifecycle emails, ads). Those follow the brand or client voice defined in that campaign's brief.
+- **Client or ghostwritten work.** Every client gets their own voice file. Never blend Oleena's examples into it.
+- **Other brands** (Blank Spaces studio voice, ventures, employers). Each needs its own guide.
+- **Neutral internal docs** (SOPs, playbooks, templates) unless she's writing them as herself.
+
+**If you're not sure, ask whose name is on it.** If the answer isn't Oleena, don't load this.
+
+## How to use this folder
 
 | If you're… | Start with |
 |---|---|
