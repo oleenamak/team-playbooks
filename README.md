@@ -26,6 +26,10 @@ Changes go through pull requests. Nothing merges without Oleena's approval.
 
 - [`docs/ai-toolkit.md`](docs/ai-toolkit.md): the AI tools Oleena uses right now, by job, and the ones she's still testing.
 
+## Brand voice
+
+- [`brand-voice/`](brand-voice/README.md): Oleena's personal brand foundation, voice, tone modes, style guide and lexicon. Leads writing in her voice should load [`brand-voice/CLAUDE.md`](brand-voice/CLAUDE.md) first.
+
 ## Archive
 
 - [Previous campaign playbook](archive/playbooks/campaign-playbook.md): historical end-to-end process; excluded from active agent instructions.
