@@ -22,7 +22,7 @@ Ask clarifying questions before writing anything.
 Cover these, roughly in this order:
 
 1. **Purpose:** what job does this skill do, and what problem goes away once it exists?
-2. **Trigger:** when should it run? Ask for 2–3 real example requests, in her words, including tags like `@rnd` or slash commands.
+2. **Trigger:** when should it run? Ask for 2–3 real example requests, in her words, including journal tags or slash commands. Her journal tag for a skill is always `@<skill-name>`, so no need to ask about tag names.
 3. **Where it runs:** Claude (chat), Claude Code, Heptabase (shared by every agent connected to her space), ChatGPT, or several of these. The GitHub copy is always the source; this answer decides where else to install it.
 4. **Inputs:** what does it get each time? A journal line, a file, a URL, a pasted draft, nothing?
 5. **Workflow:** how does she do this by hand today, step by step? Which steps need judgment and which are mechanical?
@@ -35,7 +35,7 @@ Cover these, roughly in this order:
 
 Play it back in one short block and get a yes before researching:
 
-- **Name and command:** a verb-first, lowercase, hyphenated name (e.g. `scope-idea`)
+- **Name and command:** a verb-first, lowercase, hyphenated name (e.g. `scope-idea`). The journal tag is the same name: `@scope-idea`.
 - **One-sentence job**
 - **Runs when:** the triggers
 - **Takes in / Puts out:** the inputs and the outcome
@@ -101,7 +101,7 @@ Write the skill to these standards. Where `playbooks/CONVENTIONS.md` (the "Skill
 **Then install it where it runs** (from Phase 1, question 3):
 - **Claude:** offer it as a saved skill, or send a packaged `.skill` file if it has extra files.
 - **Claude Code:** point `~/.claude/skills/` at a clone of the repo, or copy the folder in.
-- **Heptabase:** create it as a Heptabase Skill using the same instructions. Show her the name, command and one example first, and create it only after she says yes.
+- **Heptabase:** add a line for its `@<skill-name>` tag to the Space Instructions (who handles it, what it does), and create it as a Heptabase Skill using the same instructions. Show her the name, command and one example first, and create it only after she says yes.
 - **Other platforms:** paste the SKILL.md contents into that platform's instructions or skills feature, with a note pointing back to the GitHub copy.
 
 If she wants formal evals or trigger tuning afterwards, hand off to a dedicated skill-evaluation tool.

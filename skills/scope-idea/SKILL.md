@@ -1,6 +1,6 @@
 ---
 name: scope-idea
-description: Turns a rough idea into a clear verdict (Explore or Not now) by forcing a crisp why, outcome and success measure, then researching only what's worth it. Use on @rnd journal lines, /scope-idea, or "help me scope this idea".
+description: Turns a rough idea into a clear verdict (Explore or Not now) by forcing a crisp why, outcome and success measure, then researching only what's worth it. Use on @scope-idea journal lines, /scope-idea, or "help me scope this idea".
 reads: [playbooks/CONVENTIONS.md, skills/scope-idea/references/example.md, the idea and Oleena's answers]
 writes: [a scope card per idea, the Ideas list entry, a reply under the original line]
 ---
