@@ -7,7 +7,7 @@ description: Write a build memo in Oleena's voice about something she just built
 
 A build memo tells another builder-operator what Oleena built, why, what it took, how it works and what she learned. Its other job is measurement: every memo fills the same resource scorecard, and every scorecard goes in `ledger.csv` here, so she can see whether she's building faster over time.
 
-The first memo, the model for this one: "Daily Digest: building my own AI-edited morning paper" (https://claude.ai/artifact/PxZSVyKrbpyZJwRRmzncMZ). Its sections are in `template.md`.
+The first memo, the model for this one: "Daily Digest: building my own AI-edited morning paper" (https://claude.ai/artifact/PxZSVyKrbpyZJwRRmzncMZ). Its sections are in ../../templates/build-memo.md.
 
 ## 1. Load the voice
 
@@ -58,7 +58,7 @@ Report the numbers to her with how each was counted before putting them in the m
 
 ## 4. Draft the memo
 
-Create it as a Claude Doc (load the docs skill first) unless she asks for a file. Follow `template.md`: its section order, the resource table, and the "How it's counted" column, so the numbers stay comparable. Keep facts to what the conversation, repo and her answers show.
+Create it as a Claude Doc (load the docs skill first) unless she asks for a file. Follow ../../templates/build-memo.md: its section order, the resource table, and the "How it's counted" column, so the numbers stay comparable. Keep facts to what the conversation, repo and her answers show.
 
 The "What it took" section compares this build with the earlier rows in `ledger.csv`: one or two sentences on what got faster or slower and the likely reason. On the first row there's nothing to compare yet, so say so.
 

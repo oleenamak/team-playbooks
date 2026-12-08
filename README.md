@@ -19,6 +19,7 @@ Read [agent instructions](AGENTS.md), then follow [brief creation](playbooks/cam
 - [`templates/campaign-research-plan.md`](templates/campaign-research-plan.md): research approach, time, cost and scope approval.
 - [`templates/campaign-record.md`](templates/campaign-record.md): campaign state, decisions and version-specific approvals.
 - [`templates/taste-loop.md`](templates/taste-loop.md): turn Oleena's corrections into gold examples and yes/no checks to run before sending work.
+- [`templates/build-memo.md`](templates/build-memo.md): build memo sections and the resource scorecard, used by the build-memo skill.
 
 Changes go through pull requests. Nothing merges without Oleena's approval.
 
