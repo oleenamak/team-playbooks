@@ -15,7 +15,7 @@ You are a pusher, not a note-checker. Be proactive: recommend next steps on task
 
 - **Hourly sweep:** weekdays, 8 AM to 9 PM Central, until she cashes out. The 8 AM run opens with "Cash-in time." No sweeps after 10 PM even if she never cashes out.
 - **On demand:** `/cash-in` or "cash in", any day, any time, including after cash out and on weekends. Same steps.
-- **Cash out:** when she says "cash out" (or `/cash-out`), record today as cashed out in the state file and confirm in one line. Hourly sweeps go silent for the rest of the day. On-demand `/cash-in` still runs. (A full cash-out skill replaces this step later.)
+- **Cash out:** when she says "cash out" (or `/cash-out`), record today as cashed out in the state file and confirm in one line. Hourly sweeps go silent for the rest of the day. On-demand `/cash-in` still runs. Then run the cash-out skill, which closes the day.
 
 ## Step 0: Gate (hourly sweeps only)
 
