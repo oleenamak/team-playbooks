@@ -10,5 +10,6 @@
 | Skill builder (interview, research, draft and store a new skill) | Any agent | [skill-builder](skill-builder/SKILL.md) |
 | Scope an idea (clarity test, research, Explore or Not now verdict) | Any agent; runs on @rnd | [scope-idea](scope-idea/SKILL.md) |
 | AI Assessment report (monthly: builds, cost, time, leverage, outcomes) | Any agent; runs on @run-ai-assessment | [run-ai-assessment](run-ai-assessment/SKILL.md) |
+| Build memo (write-up of a build with a resource scorecard, logged to a local ledger) | Any agent | [build-memo](build-memo/SKILL.md) |
 
 These are repository skill definitions, not automatically installed runtime agents. Explicitly load the relevant SKILL.md in GrokBot/T3 unless its harness is configured to discover it. Keep this repository canonical; do not maintain independently edited installed copies. Read setup in ../setup/campaign-brief.md.
