@@ -32,6 +32,7 @@ Read the state file. If today is marked cashed out, or it is a weekend, or it is
 4. A tagged line with a 🤖 reply under it is handled, unless she added a new note or tag under the reply. If another agent's only reply is "💬 working on this" and it is 2+ days old, flag it in the ping as stalled. Do not touch the line.
 5. List the Heptabase Inbox (active, plus later items whose remind date is today or past). Note what is new since the last run (compare with the state file), overdue, or untouched for 3+ days. Company cards are job-search items: route them to the job-search bot, and don't plan them yourself.
 6. Skim cards she edited since the last run to see what she is actually working on. If today's journal is empty, build the next move from her open tasks.
+7. Read the newest entry in the R&D Lead's daily feed (see Platform notes). Deliver it once per day: in the first run after it appears, its find and challenge become the **R&D** line of the ping. Relay any "For Career Agent" ideas to the job-search agent instead of pushing her on them.
 
 ## Step 2: Handle tagged lines
 
@@ -75,6 +76,7 @@ Then: finish the case-study outline · book the dentist (3 slots below)
 Done since last: drafted Priya follow-up · merged 2 duplicate Inbox tasks
 Needs your yes: @scope-idea "AI newsletter" is bigger, my take: Explore, Claude should run it
 Stretch: you've rewritten the portfolio intro 3 days running; ship v1 today and iterate
+R&D: find: lead + worker agents (link), your version: cash-in with a research worker · challenge: ship the bio today, not next week
 Give me work: queue's light. What's the one thing you're dreading this week?
 ```
 
@@ -110,4 +112,4 @@ Write to the state file: run time, Inbox items seen (id and title), lines handle
 
 ## Platform notes
 
-- **Hermes:** the hourly sweep is a Hermes cron job (`0 8-21 * * 1-5`, America/Chicago) loading this skill and delivering to Telegram. The state file is `~/.hermes/cash-in/state.md`, and the cash-out marker is a `Cashed out: YYYY-MM-DD` line in it. Heptabase writes need the desktop client open: on a "no client ready" error run `open -g -a Heptabase`, wait about 20 seconds, and retry once, then fall back to running on the server. End silent runs with `[SILENT]`.
+- **Hermes:** the hourly sweep is a Hermes cron job (`0 8-21 * * 1-5`, America/Chicago) loading this skill and delivering to Telegram. The state file is `~/.hermes/cash-in/state.md`, and the cash-out marker is a `Cashed out: YYYY-MM-DD` line in it. Heptabase writes need the desktop client open: on a "no client ready" error run `open -g -a Heptabase`, wait about 20 seconds, and retry once, then fall back to running on the server. End silent runs with `[SILENT]`. The R&D Lead's daily feed is `~/.hermes/profiles/rnd/workspace/feed.md` (newest entry last); record in the state file which entry date you delivered so it isn't repeated.
