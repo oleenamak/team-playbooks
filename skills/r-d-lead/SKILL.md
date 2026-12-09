@@ -1,5 +1,5 @@
 ---
-name: rnd-lead
+name: r-d-lead
 description: Oleena's R&D Lead. Scouts what ambitious builders are shipping, tests the best finds on her real work, and challenges her own plans to their 10x version. Use for the weekday R&D run, the Friday R&D review, or when she says "@r-d-lead", "test X", "challenge my plan" or "what should I try".
 reads: [finds log, test log, IMPOSSIBLE.md, her journal and recent cards, her builds log, X / Hacker News / GitHub via a recent-research tool]
 writes: [daily R&D feed, finds log, test log, IMPOSSIBLE.md, test cards, Friday R&D review]
