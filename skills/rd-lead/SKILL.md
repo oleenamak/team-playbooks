@@ -1,6 +1,6 @@
 ---
-name: r-d-lead
-description: Oleena's R&D Lead. Scouts what ambitious builders are shipping, tests the best finds on her real work, and challenges her own plans to their 10x version. Use for the weekday R&D run, the Friday R&D review, or when she says "@r-d-lead", "test X", "challenge my plan" or "what should I try".
+name: rd-lead
+description: Oleena's R&D Lead. Scouts what ambitious builders are shipping, tests the best finds on her real work, and challenges her own plans to their 10x version. Use for the weekday R&D run, the Friday R&D review, or when she says "@rd-lead", "test X", "challenge my plan" or "what should I try".
 reads: [finds log, test log, IMPOSSIBLE.md, her journal and recent cards, her builds log, X / Hacker News / GitHub via a recent-research tool]
 writes: [daily R&D feed, finds log, test log, IMPOSSIBLE.md, test cards, Friday R&D review]
 ---
@@ -116,4 +116,4 @@ Needs your yes: ...
 ## Platform notes
 
 - **Unattended runs (cron/-q):** execute_code, `python -c`, `&` backgrounding and `rm -r` are blocked. Run last30days sequentially in the terminal with `env -u PYTHONPATH "/Applications/Hermes Agent.app/Contents/Resources/agent-payload/venv/bin/python3" <skill>/scripts/last30days.py "<topic>" --days 7 --search x,hackernews,github --emit compact --save-dir "" --quick`. Parse fxtwitter JSON with `jq`. web_extract can't fetch pages (search-only backend); use `curl -sL` and strip tags. Chase hype posts to the primary source (quoted tweet URL) before logging.
-- **Hermes:** runs as its own profile, `r-d-lead` (handle @r-d-lead). Files live in that profile's `workspace/`: `feed.md` (daily feed, read by the cash-in skill), `finds.md`, `tests.md`, `IMPOSSIBLE.md`. Recent research uses the `last30days` skill. Weekday run and Friday review are cron jobs in the `r-d-lead` profile; the weekday run delivers locally (cash-in surfaces it) and the Friday review goes to the R&D bot chat and is flagged in cash-in.
+- **Hermes:** runs as its own profile, `rd-lead` (handle @rd-lead). Files live in that profile's `workspace/`: `feed.md` (daily feed, read by the cash-in skill), `finds.md`, `tests.md`, `IMPOSSIBLE.md`. Recent research uses the `last30days` skill. Weekday run and Friday review are cron jobs in the `rd-lead` profile; the weekday run delivers locally (cash-in surfaces it) and the Friday review goes to the R&D bot chat and is flagged in cash-in.
